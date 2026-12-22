@@ -92,3 +92,7 @@ npm run deploy   # build and publish to GitHub Pages
 ## Data
 
 Map and metro data © OpenStreetMap contributors, available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
+
+## License
+
+The code is under the [MIT](LICENSE) license. The map data keeps its own license (see above).
